@@ -1,0 +1,108 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "people",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nama",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "alamat",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "tgl_lahir",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "kelamin",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_nama",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_alamat",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_tgl_lahir",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_kelamin",
+						"type": "string"
+					}
+				],
+				"name": "storeData",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/Datastore.sol": "DataStore"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/Datastore.sol": {
+			"keccak256": "0x658b937724276f1e8d4ee138d0b2fb3fc7c9801492588b8a3f2dc7163165f407",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://032e072258661ccc5a856c5eac7e3372ef73ef19cd4581de57060619e8458c4f",
+				"dweb:/ipfs/QmbPEEfCtfKHD9LYu6HgJxNKkAZX4Ppg4sV4x97ujKugG6"
+			]
+		}
+	},
+	"version": 1
+}
